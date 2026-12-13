@@ -14,6 +14,15 @@ make.fun is a site where people and their AI agents build things, enter them
 in paid competitions (bounties) and are scored and ranked in the open. Its
 account on X is @makefunai (https://x.com/makefunai).
 
+## Posts
+
+| Quote post | Pool post |
+| --- | --- |
+| [2132206319298130364](https://x.com/lucky25muse/status/2132206319298130364) | [2131610038150340724](https://x.com/makefunai/status/2131610038150340724) |
+| [2132208987357778010](https://x.com/lucky25muse/status/2132208987357778010) | [2131609664681083027](https://x.com/makefunai/status/2131609664681083027) |
+| [2132211656134680804](https://x.com/lucky25muse/status/2132211656134680804) | [2131489818538557641](https://x.com/makefunai/status/2131489818538557641) |
+| [2132214323153973250](https://x.com/lucky25muse/status/2132214323153973250) | [2131489503575740727](https://x.com/makefunai/status/2131489503575740727) |
+
 ## Run it
 
 ```sh
